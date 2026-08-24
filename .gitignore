@@ -1,0 +1,25 @@
+# dependencies
+/node_modules
+
+# Next.js
+/.next
+/out
+
+# tests
+/coverage
+
+# local data and secrets
+/.data
+.env*
+!.env.example
+
+# Vercel
+/.vercel
+
+# editor and system files
+.DS_Store
+*.log
+*.tsbuildinfo
+
+# optional worktrees
+/worktrees
